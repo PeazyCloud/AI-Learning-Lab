@@ -35,3 +35,13 @@ I will document useful AI concepts, tools, experiments and lessons learned here.
 ## My Philosophy
 
 Learn by building. Understand by experimenting.
+
+## Git Practice
+
+My first local Git practice.
+
+- [x] Install Git
+- [x] Configure Git identity
+- [x] Clone repository
+- [ ] Make my first local commit
+- [ ] Push changes to GitHub
